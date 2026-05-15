@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "700625095095",
+    "project_id": "GramaAngana-88673",
+    "storage_bucket": "GramaAngana-88673.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:700625095095:android:5efe2b51f8603e45824032",
+        "android_client_info": {
+          "package_name": "com.example.GramaAngana"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAruRfPZzEEst0NZuHTHw-wERmPMO_PXWg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
